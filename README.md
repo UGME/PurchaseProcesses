@@ -6,6 +6,7 @@ There are sub projects covering
 3. Upload vendor invoices through a vetting process to create GP payable transactions
 4. Approval process for Purchase Orders
 5. Payable dashboard showing the needs for today, tomorrow and next week
+--------------------------------------------------------------------------
 
 1. Purchase Order to Invoice Review
 this is directed at one Vendor (Niagara) at present but I think we should have a list of vendors that would be monitored.
