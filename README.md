@@ -143,5 +143,5 @@ we need to configure GP to start a PO approval process.  The process with use th
 
 5. Dashboard
 We should be able to represent the status of the health of payables in the system
-Payables over due (past DueDate), Payables due in the next 7 days and future payables due >7 days.  All of this should be predicated on the DueDate. It would be a good idea to create a ent on scorecard to measure out vendor performance over the past 12 rolling months
+Payables over due (past DueDate), Payables due in the next 7 days and future payables due >7 days.  All of this should be predicated on the DueDate. It would be a good idea to create a ent on scorecard to measure our vendor performance over the past 12 rolling months
 	
